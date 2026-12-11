@@ -1,0 +1,62 @@
+# Day of: Monday, December 14
+
+## Logistics
+
+| | |
+|---|---|
+| Time | 2:00–3:00 pm ET |
+| Place | 300 Kent Avenue, Suite 609, Brooklyn, NY 11249 |
+| Arrive | 1:50 pm. Check the route on Monday morning. |
+| Bring | Photo ID (for building check-in), water, a pen, a small notebook |
+| Wear | Startup casual |
+| Contact | Courtney Walsh (recruiter), if you are late |
+
+## Monday morning
+
+- [ ] Read this page.
+- [ ] Do one practice problem aloud, 30 minutes, at a fast pace.
+- [ ] Read the rubric in [process.md](process.md#the-rubric-and-how-to-show-each-item) one more time.
+- [ ] Eat lunch before 1 pm.
+- [ ] Stop prep at noon. Walk.
+
+## Cheat sheet
+
+**Three stages. Say each change of stage out loud.**
+
+1. **Requirements (10 min).** Restate. Users. 3–5 core features. Out of scope with reasons. Numbers. NFRs: tenant isolation, no loss / no duplicates, latency, availability, HIPAA and consent. Confirm.
+2. **Data model (15 min).** Entities. Keys. `org_id` everywhere. Cardinality. States as enums. Unique constraints for correctness. Access-pattern indexes. One extensibility point. Walk one example.
+3. **Architecture and data flow (20 min).** Simplest version first. Numbered arrows. Second flow. Reason for each added part. Access control in three layers (authn, authz, RLS + audit). Failures: duplicates, crashes, provider down, out of order, disconnects. First bottleneck.
+
+**Say these:**
+- "Before I draw anything, I'd like to ask a few questions."
+- "I'll leave X out because it does not change the core design."
+- "I'll use X because Y. The cost is Z."
+- "Does this match what you had in mind?"
+- "Good point. That changes X. I'll update it."
+- "The hard part here is X. Do you want me to go deep there?"
+
+**Numbers:** 5,000 practices · ~1M messages a day · ~12/s average, ~60/s peak · ~1 GB a day · ~2,000 concurrent calls at peak · one Postgres is enough.
+
+**Recura facts you can use in questions:** two numbers per practice (Recura and PatientNow) · sender types AI / staff / system · 11 booking integrations · Twilio · TypeScript and Postgres · about 7 engineers.
+
+## 60-second intro
+
+Say this in your own words. Keep it to one minute.
+
+> I studied computer science at Notre Dame. I worked at Accenture Federal on the VA's Digital GI Bill, then at Gentex, where I wrote software requirements for camera-based mirror products. This year I came to Brooklyn for the Fractal accelerator. Since then I have built and shipped full-stack projects: Brain Pong, a real-time pipeline that streams eye-movement signals into a live game, and an AI speech detector. For your take-home I built a workflow engine with triggers and actions. Recura's messaging and automation work is the kind of system I want to own.
+
+## Questions to ask the panel
+
+Pick two. Leave time for the last one.
+
+1. "What is the hardest part of the messaging stack today?"
+2. "What would a new engineer own in the first 90 days?"
+3. "How do on-call and incidents work for the team?"
+4. "How do Recura's roadmap and PatientNow's platform fit together over the next year?"
+5. "In the design I drew today, what would you have pushed on more?"
+6. **Always:** "What are the next steps, and the timeline?"
+
+## After
+
+- [ ] Same day: a short thank-you email to Courtney, for the panel. Name one thing from the discussion.
+- [ ] Write down the problem and what you would change. It helps for later rounds anywhere.

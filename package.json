@@ -1,0 +1,13 @@
+{
+  "name": "recura-interview",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node dashboard/build.mjs",
+    "deploy": "npm run build && cd dashboard/dist && vercel deploy --prod --yes"
+  },
+  "devDependencies": {
+    "marked": "^18.4.1",
+    "mermaid": "^12.4.1"
+  }
+}
