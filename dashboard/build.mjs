@@ -45,6 +45,7 @@ const PAGES = [
   { id: "p03", file: "practice/03-reminders.md", title: "Reminders", num: "03", group: "Practice", drill: true },
   { id: "p04", file: "practice/04-ai-receptionist.md", title: "AI receptionist", num: "04", group: "Practice", drill: true },
   { id: "p05", file: "practice/05-booking.md", title: "Booking", num: "05", group: "Practice", drill: true },
+  { id: "p06", file: "practice/06-patient-portal.md", title: "Patient portal", num: "06", group: "Practice", drill: true },
   { id: "company", file: "company.md", title: "Company", group: "Know" },
   { id: "primer", file: "primer.md", title: "Primer", group: "Know" },
 ];

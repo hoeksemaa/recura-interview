@@ -13,7 +13,7 @@ Prep for the final-round interview for **Software Engineer, Recura** (PatientNow
 
 1. [process.md](process.md): the full interview process, and the final round in the company's own words. **Start here.**
 2. [game-plan.md](game-plan.md): what to do in each part of the 60 minutes, with phrases to use.
-3. [practice/](practice/): five Recura-shaped design problems with worked answers. Do them aloud at a whiteboard.
+3. [practice/](practice/): six Recura-shaped design problems with worked answers. Do them aloud at a whiteboard.
 4. [primer.md](primer.md): SMS and voice basics, HIPAA basics, and the patterns that come up in messaging systems.
 5. [company.md](company.md): PatientNow and Recura: products, history, market, and hard problems.
 6. [day-of.md](day-of.md): logistics, a one-page cheat sheet, and questions to ask the panel.
@@ -21,9 +21,9 @@ Prep for the final-round interview for **Software Engineer, Recura** (PatientNow
 ## Prep schedule
 
 - [ ] **Fri evening (1 h):** read `process.md`, `game-plan.md`, and `company.md`.
-- [ ] **Sat morning (1.5 h):** do practice 01 aloud, 45 min with a timer. Compare with the worked answer and score it.
+- [ ] **Sat morning (1.5 h):** do practice 06 (patient portal) aloud, 45 min with a timer. Compare with the worked answer and score it.
 - [ ] **Sat morning (1 h):** do practice 02 aloud the same way.
-- [ ] **Sun (paper only, 1–2 h):** print `day-of.md` and practice 03–05. Sketch each design on paper from the prompt only.
+- [ ] **Sun (paper only, 1–2 h):** print `day-of.md` and practice 01, 03, 04, and 05. Sketch each design on paper from the prompt only.
 - [ ] **Mon morning (1.5 h):** do your weakest practice problem again, aloud. Read `day-of.md`. Stop prep at noon.
 - [ ] **Mon 1:30 pm:** leave, to arrive 10 minutes early.
 

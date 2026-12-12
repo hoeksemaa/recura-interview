@@ -45,7 +45,7 @@
 
 Say this in your own words. Keep it to one minute.
 
-> I studied computer science at Notre Dame. I worked at Accenture Federal on the VA's Digital GI Bill, then at Gentex, where I wrote software requirements for camera-based mirror products. This year I came to Brooklyn for the Fractal accelerator. Since then I have built and shipped full-stack projects: Brain Pong, a real-time pipeline that streams eye-movement signals into a live game, and an AI speech detector. For your take-home I built a workflow engine with triggers and actions. Recura's messaging and automation work is the kind of system I want to own.
+> I studied computer science at Notre Dame. I worked at Accenture Federal on the VA's Digital GI Bill, then at Gentex as a software requirements engineer. There I rewrote the requirements for a camera and display system: I modeled its states and transitions, and I used configuration files so that one spec covered many customers. This year I came to Brooklyn for the Fractal accelerator. Since then I have built and shipped full-stack projects: Brain Pong, a real-time pipeline that streams eye-movement signals into a live game, and an AI speech detector. For your take-home I built a workflow engine with triggers and actions. Recura's messaging and automation work is the kind of system I want to own.
 
 ## Questions to ask the panel
 

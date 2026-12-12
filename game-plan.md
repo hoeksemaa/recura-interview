@@ -42,7 +42,7 @@ Diagram key (say it once):
 
 1. **Restate the problem in one sentence.** "So the goal is to let front-desk staff see and answer every patient message in one place. Is that right?"
 2. **Ask who the users are.** Practice staff (front desk, provider, manager, owner)? Patients? The AI agent? Recura's own support team?
-3. **Ask about the core actions.** Ask "what must a user be able to do?" Write 3–5 numbered features. Use verbs: "Staff reply to a patient by SMS."
+3. **Ask about the core actions.** First, treat the system as a black box: what goes in, what comes out, and what it does. Then ask "what must a user be able to do?" Write 3–5 numbered features. Use verbs: "Staff reply to a patient by SMS."
 4. **Ask about scope edges.** One location or many? Which channels? Does the AI act first? Does a human approve? Is PatientNow the source of truth?
 5. **Write an out-of-scope list.** Say why each item waits: "Analytics is important, but it does not change the core design. I'll leave it out unless you want it."
 6. **Get numbers.** Ask first. If they say "you decide", give your own estimate and say it is an estimate. See [the numbers below](#back-of-the-envelope-numbers).

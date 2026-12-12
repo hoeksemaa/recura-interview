@@ -1,6 +1,6 @@
 # Practice problems
 
-Five design problems from Recura's product area. Each has a prompt and a worked answer in the interview's three stages.
+Six design problems from Recura's product area. Each has a prompt and a worked answer in the interview's three stages.
 
 | # | Problem | Hard part | Why it is likely |
 |---|---|---|---|
@@ -9,6 +9,7 @@ Five design problems from Recura's product area. Each has a prompt and a worked 
 | 03 | [Appointment reminders](03-reminders.md) | Reschedules, time zones, quiet hours, carrier rate limits | Scheduled, event-driven sends are core to the product |
 | 04 | [AI receptionist](04-ai-receptionist.md) | Voice latency; safe tool use; handoff to a human | Recura's main product |
 | 05 | [Booking](05-booking.md) | No double booking under concurrency; source of truth | The AI books into PatientNow's calendar |
+| 06 | [Patient portal](06-patient-portal.md) | Patient identity and access; exactly-once writes into PatientNow | Booking, purchases, and forms on PatientNow data; access control is the whole problem |
 
 ## How to drill
 
