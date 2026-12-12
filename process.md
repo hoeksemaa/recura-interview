@@ -64,7 +64,7 @@ Courtney sent two emails on December 9. These are their exact words.
 
 ## What this tells you
 
-1. **The structure is fixed.** Requirements, then data model, then architecture and data flow. Follow their order. Say each change of stage out loud: "I think the requirements are clear enough. I'll move to the data model."
+1. **The structure is fixed.** Requirements, then data model, then architecture and data flow. Follow their order. Say each change of stage out loud: "The requirements are clear. Next, the data model."
 2. **The data model is its own stage.** Most system design prep skips it. Here it is one third of the interview. Draw real tables with keys, relations, and status fields. See [game-plan.md](game-plan.md#stage-2-data-model-15-min).
 3. **Access control is named in the rubric.** Show who can see what, and where the system enforces it. In multi-tenant health software, a mistake here is the worst bug.
 4. **"Avoids unnecessary complexity" is named in the rubric.** Do not add Kafka, microservices, or sharding by default. Give a number that shows each part is necessary.

@@ -35,4 +35,4 @@ The dashboard shows these files, and tracks the prep checklist and practice scor
 
 ## The one idea to keep
 
-The panel scores **how you think**, not a perfect diagram. Say each decision and its reason out loud. Start simple. Add complexity only when a requirement makes it necessary. Recura's scale is modest (thousands of practices, not millions of users), so correctness, reliability, tenant isolation, and HIPAA matter more than raw throughput.
+The panel scores **how you think**, not a perfect diagram. Say each decision and its reason out loud, as a decision: no "I think", no "maybe". Start simple. Add complexity only when a requirement makes it necessary. Recura's scale is modest (thousands of practices, not millions of users), so correctness, reliability, tenant isolation, and HIPAA matter more than raw throughput.

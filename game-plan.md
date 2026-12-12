@@ -101,32 +101,45 @@ Choices to say out loud:
    - Events out of order → status moves only forward. Order by provider timestamp.
    - The realtime connection drops → the client refetches from a cursor when it reconnects.
 7. **Scale.** Say where the first bottleneck appears, and what you do then. Do not build it now.
-   - "Messages grow about 1 GB a day. In a year, I'd partition `message` by month."
+   - "Messages grow about 1 GB a day. At about one year, I'll partition `message` by month."
    - "If one practice sends a 10,000-text campaign, I rate-limit per sending number, because carriers limit throughput."
 
 ## Deep dive (5 min)
 
 If the panel does not pick, offer the hardest part: "The hardest part is never double-texting a patient when a worker crashes. Do you want me to go deeper there?"
 
+## How you sound
+
+The panel scores communication. Present the design like a design review for a leadership team: each decision, its reason, and its cost.
+
+- **Say decisions, not guesses.** Cut "I think", "maybe", "probably", "I guess", "kind of", and "just".
+- **A gap is a next step.** Do not apologize, and do not call a part of the design a failure. Say "Next: access control."
+- **When you do not know a fact,** say what you know, make an assumption, and continue.
+- **When a panelist pushes,** agree fast, say what changes, and change the board.
+- **Do not ask "Does that make sense?"** Ask "Do you want me to go deeper here, or move on?"
+- **Pause instead of filler.** A 2-second silence sounds more confident than "um".
+
 ## Phrases
 
 | Moment | Say |
 |---|---|
-| Start | "Before I draw anything, I'd like to ask a few questions." |
+| Start | "Before I draw anything, I'll ask a few questions." |
 | Unknown number | "I'll assume about 5,000 practices. Tell me if that is far off." |
 | Scope | "I'll leave X out because it does not change the core design. I can come back to it." |
-| A decision | "I'll use X because Y. The cost is Z. If Z becomes a problem, I'd switch to W." |
+| A decision | "I'll use X because Y. The cost is Z. If Z becomes a problem, I'll switch to W." |
 | Check in | "Does this match what you had in mind?" or "Do you want me to go deeper here, or move on?" |
-| Change of stage | "I think the model covers our features. I'll move to the architecture." |
-| You don't know | "I haven't used X in production. I'd expect it to work like this ... Is that how you use it?" |
-| Pushback | "Good point. That breaks my assumption about X. I'll change it to Y." |
-| Stuck | "Let me walk one request through the system. That usually shows the gap." |
-| Simplicity | "This is the simplest version that meets the requirements. Here is what I'd add first, and when." |
+| Change of stage | "The model covers our features. Next, the architecture." |
+| You don't know | "I haven't run X in production. Here is what I know, and how I'll use it here. Is that how you use it?" |
+| Pushback | "Good catch. That changes X, so Y is the better choice. I'll change it." |
+| Stuck | "I'll walk one request through the system. That shows the gap." |
+| Time is short | "We have 10 minutes. I'll spend them on the hardest part: X." |
+| Simplicity | "This is the simplest version that meets the requirements. Here is what I add first, and when." |
 
 ## Mistakes to avoid
 
 - **Boxes before requirements.** The panel scores requirements first.
 - **Big-tech scale.** Recura serves thousands of practices. Kafka, microservices, and sharding on day one fail "avoids unnecessary complexity".
+- **Hedge words.** "I think" and "maybe" make a correct design sound like a guess.
 - **Silent drawing.** Talk while you draw. If you need to think, say "Let me think for 20 seconds."
 - **No access control.** It is in the rubric. Say who can read each thing.
 - **Only the happy path.** Name at least three failures and what the system does.

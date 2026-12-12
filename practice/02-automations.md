@@ -39,7 +39,7 @@
 
 ### Numbers
 
-~1–2M events a day. ~100,000 runs a day. Many runs wait at once, maybe 1M waiting runs. **The scheduler query (`next_wake_at <= now()`) is the hot path. Index it.**
+~1–2M events a day. ~100,000 runs a day. Many runs wait at once, about 1M waiting runs. **The scheduler query (`next_wake_at <= now()`) is the hot path. Index it.**
 
 ## Stage 2: Data model
 

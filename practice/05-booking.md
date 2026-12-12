@@ -33,7 +33,7 @@
 
 ### Numbers
 
-5,000 practices × 30 bookings a day = **150,000 bookings a day, ~2 a second.** Reads are maybe 20× higher. **This is a correctness problem, not a scale problem.**
+5,000 practices × 30 bookings a day = **150,000 bookings a day, ~2 a second.** Reads are about 20× higher. **This is a correctness problem, not a scale problem.**
 
 ## Stage 2: Data model
 

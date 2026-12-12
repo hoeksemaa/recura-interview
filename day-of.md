@@ -14,7 +14,7 @@
 ## Monday morning
 
 - [ ] Read this page.
-- [ ] Do one practice problem aloud, 30 minutes, at a fast pace.
+- [ ] Do one practice problem aloud, 30 minutes, at a fast pace. Record it and count the hedge words.
 - [ ] Read the rubric in [process.md](process.md#the-rubric-and-how-to-show-each-item) one more time.
 - [ ] Eat lunch before 1 pm.
 - [ ] Stop prep at noon. Walk.
@@ -27,8 +27,10 @@
 2. **Data model (15 min).** Entities. Keys. `org_id` everywhere. Cardinality. States as enums. Unique constraints for correctness. Access-pattern indexes. One extensibility point. Walk one example.
 3. **Architecture and data flow (20 min).** Simplest version first. Numbered arrows. Second flow. Reason for each added part. Access control in three layers (authn, authz, RLS + audit). Failures: duplicates, crashes, provider down, out of order, disconnects. First bottleneck.
 
+**Sound like this:** decision, reason, cost, move on. No "I think", "maybe", or "sorry". A gap is a next step, not a failure.
+
 **Say these:**
-- "Before I draw anything, I'd like to ask a few questions."
+- "Before I draw anything, I'll ask a few questions."
 - "I'll leave X out because it does not change the core design."
 - "I'll use X because Y. The cost is Z."
 - "Does this match what you had in mind?"
@@ -53,7 +55,7 @@ Pick two. Leave time for the last one.
 2. "What would a new engineer own in the first 90 days?"
 3. "How do on-call and incidents work for the team?"
 4. "How do Recura's roadmap and PatientNow's platform fit together over the next year?"
-5. "In the design I drew today, what would you have pushed on more?"
+5. "Which part of this design is closest to what you run today?"
 6. **Always:** "What are the next steps, and the timeline?"
 
 ## After

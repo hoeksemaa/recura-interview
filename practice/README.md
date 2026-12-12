@@ -14,7 +14,7 @@ Five design problems from Recura's product area. Each has a prompt and a worked 
 
 1. Read the prompt only. Close the answer.
 2. Set a 45-minute timer. Stand at a whiteboard, or use paper.
-3. Talk out loud the whole time, as if three people are there. Record your voice on your phone if you can.
+3. Talk out loud the whole time, as if three people are there. Record your voice on your phone. On playback, count each hedge word ("I think", "maybe", "probably", "sorry").
 4. Do the three stages in order: requirements (10 min), data model (15 min), architecture and data flow (20 min).
 5. Open the worked answer. Score yourself with the checklist below.
 6. Do the follow-up questions at the end of the answer, aloud, 1 minute each.
@@ -41,11 +41,12 @@ Give 1 point for each yes.
 - [ ] I said where authentication, authorization, and row-level security happen.
 - [ ] I covered at least 3 failures: duplicates, crashes, provider outage.
 - [ ] I gave a reason for each part I added (queue, cache, worker).
-- [ ] I said where the first bottleneck appears, and what I'd do then.
+- [ ] I said where the first bottleneck appears, and what I do then.
 
 **Judgment and communication**
 - [ ] I said what the hard part is, and spent the most time there.
 - [ ] I said at least two tradeoffs in the form "X because Y; the cost is Z".
 - [ ] I checked in with the "panel" at least three times.
+- [ ] I stated each decision with no hedge words: no "I think", "maybe", or "probably".
 
-A score of 14 or more out of 17 is a strong interview.
+A score of 15 or more out of 18 is a strong interview.
