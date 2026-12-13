@@ -17,7 +17,7 @@ Six design problems from Recura's product area. Each has a prompt and a worked a
 2. Set a 45-minute timer. Stand at a whiteboard, or use paper.
 3. Talk out loud the whole time, as if three people are there. Record your voice on your phone. On playback, count each hedge word ("I think", "maybe", "probably", "sorry").
 4. Do the three stages in order: requirements (10 min), data model (15 min), architecture and data flow (20 min).
-5. Open the worked answer. Score yourself with the checklist below.
+5. Open the worked answer. Score yourself with the checklist below. Problem 06 has a check at the end of each stage: open it, tick the must-haves, then start the next stage from its reference answer.
 6. Do the follow-up questions at the end of the answer, aloud, 1 minute each.
 
 ## Self-score checklist

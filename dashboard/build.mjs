@@ -45,7 +45,7 @@ const PAGES = [
   { id: "p03", file: "practice/03-reminders.md", title: "Reminders", num: "03", group: "Practice", drill: true },
   { id: "p04", file: "practice/04-ai-receptionist.md", title: "AI receptionist", num: "04", group: "Practice", drill: true },
   { id: "p05", file: "practice/05-booking.md", title: "Booking", num: "05", group: "Practice", drill: true },
-  { id: "p06", file: "practice/06-patient-portal.md", title: "Patient portal", num: "06", group: "Practice", drill: true },
+  { id: "p06", file: "practice/06-patient-portal.md", title: "Patient portal", num: "06", group: "Practice", drill: true, staged: true },
   { id: "company", file: "company.md", title: "Company", group: "Know" },
   { id: "primer", file: "primer.md", title: "Primer", group: "Know" },
 ];
@@ -134,6 +134,11 @@ function buildPage(p) {
     const s = sections(md);
     page.prep = render(p, s["Prep schedule"]);
     page.idea = render(p, s["The one idea to keep"]);
+  } else if (p.drill && p.staged) {
+    // Staged drill: each stage has a task, then a <details class="check"> with its answer.
+    page.drill = true;
+    page.staged = true;
+    page.html = render(p, md);
   } else if (p.drill) {
     const cut = md.search(/^\*\*The hard part:\*\*/m);
     page.drill = true;

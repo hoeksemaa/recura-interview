@@ -52,7 +52,8 @@ if (window.mermaid) {
   });
 }
 function drawDiagrams(el) {
-  const nodes = $$(".mermaid:not([data-processed])", el).filter((n) => n.offsetParent !== null);
+  const nodes = $$(".mermaid:not([data-processed]):not([data-queued])", el).filter((n) => n.offsetParent !== null);
+  for (const n of nodes) n.setAttribute("data-queued", "");
   if (window.mermaid && nodes.length) mermaid.run({ nodes }).catch((e) => console.error(e));
 }
 
@@ -212,7 +213,7 @@ const STAGES = [
 
 function renderDrill(p, reveal) {
   const t = (timers[p.id] ||= { acc: 0, since: null });
-  const d = (drafts[p.id] ||= { checks: Array(RUBRIC_TOTAL).fill(false), note: "" });
+  const d = (drafts[p.id] ||= { checks: Array(RUBRIC_TOTAL).fill(false), note: "", must: {}, open: {} });
   let i = 0;
   const groups = DATA.rubric.groups
     .map(
@@ -227,9 +228,13 @@ function renderDrill(p, reveal) {
     .join("");
   main.innerHTML = `<div class="drillpage">
     <article class="doc">
-      ${p.prompt}
+      ${
+        p.staged
+          ? p.html
+          : `${p.prompt}
       <div class="reveal ${reveal ? "gone" : ""}"><button class="btn primary" id="show">Show worked answer</button><span>Do the problem aloud first. Then open the answer and score yourself.</span></div>
-      <div class="answer" ${reveal ? "" : "hidden"}>${p.html}</div>
+      <div class="answer" ${reveal ? "" : "hidden"}>${p.html}</div>`
+      }
     </article>
     <aside class="rail">
       <section class="card timer">
@@ -249,11 +254,13 @@ function renderDrill(p, reveal) {
   </div>`;
 
   const answer = $(".answer", main);
-  $("#show").addEventListener("click", () => {
-    answer.hidden = false;
-    $(".reveal", main).classList.add("gone");
-    drawDiagrams(answer);
-  });
+  if (p.staged) wireChecks(d);
+  else
+    $("#show").addEventListener("click", () => {
+      answer.hidden = false;
+      $(".reveal", main).classList.add("gone");
+      drawDiagrams(answer);
+    });
   const sc = () => ($("#sc").textContent = d.checks.filter(Boolean).length);
   for (const box of $$(".ri input", main)) {
     box.addEventListener("change", () => {
@@ -280,16 +287,43 @@ function renderDrill(p, reveal) {
     const mins = Math.round(elapsed(t) / 60000);
     list.push({ at: new Date().toISOString(), score: d.checks.filter(Boolean).length, mins, note: d.note.trim(), checks: d.checks });
     store.set("attempts:" + p.id, list);
-    drafts[p.id] = { checks: Array(RUBRIC_TOTAL).fill(false), note: "" };
+    drafts[p.id] = { checks: Array(RUBRIC_TOTAL).fill(false), note: "", must: {}, open: d.open };
     t.acc = 0;
     t.since = null;
-    renderDrill(p, !answer.hidden);
+    renderDrill(p, Boolean(answer && !answer.hidden));
     renderSide(p.id);
     flash($("#tries"));
   });
   renderTries(p);
   tick();
-  if (reveal) drawDiagrams(answer);
+  if (reveal && answer) drawDiagrams(answer);
+}
+
+// Staged drills: each <details class="check"> holds one stage's must-haves and answer.
+// Open panels and ticked must-haves last until the attempt is saved.
+function wireChecks(d) {
+  $$("details.check", main).forEach((det, j) => {
+    det.open = Boolean(d.open[j]);
+    det.addEventListener("toggle", () => {
+      d.open[j] = det.open;
+      if (det.open) drawDiagrams(det);
+    });
+  });
+  $$('details.check li input[type="checkbox"]', main).forEach((box, k) => {
+    const li = box.closest("li");
+    box.disabled = false;
+    box.checked = Boolean(d.must[k]);
+    li.classList.add("task");
+    li.classList.toggle("done", box.checked);
+    box.addEventListener("change", () => {
+      d.must[k] = box.checked;
+      li.classList.toggle("done", box.checked);
+    });
+    li.addEventListener("click", (e) => {
+      if (e.target === box || e.target.closest("a")) return;
+      box.click();
+    });
+  });
 }
 
 let undo = null;
@@ -419,10 +453,15 @@ function go() {
   document.title = `${page ? page.title : stub ? stub.title : ""} · Recura final round`;
   if (anchor) {
     const el = document.getElementById(anchor);
+    const det = el && el.closest("details");
+    if (det) det.open = true;
     if (el) main.scrollTop = el.getBoundingClientRect().top - main.getBoundingClientRect().top + main.scrollTop - 16;
   }
 }
 window.addEventListener("hashchange", go);
+window.addEventListener("beforeprint", () => {
+  for (const det of $$("details", main)) det.open = true;
+});
 window.addEventListener("storage", () => go());
 
 (async () => {
