@@ -51,12 +51,15 @@ Say this in your own words. Keep it to one minute.
 
 Pick two. Leave time for the last one.
 
-1. "What is the hardest part of the messaging stack today?"
-2. "What would a new engineer own in the first 90 days?"
-3. "How do on-call and incidents work for the team?"
-4. "How do Recura's roadmap and PatientNow's platform fit together over the next year?"
-5. "Which part of this design is closest to what you run today?"
-6. **Always:** "What are the next steps, and the timeline?"
+1. "What would a new engineer own in the first 90 days, and how would you know it's going well?"
+2. "What part of the system pages someone most often today, and what are you doing about it?"
+3. "How do you test the integrations with PatientNow and the other booking systems?"
+4. "How do you check the AI receptionist's quality before a change ships?"
+5. "What do the engineers who do best here have in common?"
+6. "Which part of this design is closest to what you run today?"
+7. **Always:** "What are the next steps, and the timeline?"
+
+Ask two, and follow up on each answer. Write the answers down for the thank-you email.
 
 ## After
 
