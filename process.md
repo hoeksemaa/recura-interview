@@ -98,13 +98,14 @@ The job post lists four company values. The rubric scores the same things.
 
 ## The likely problem
 
-The panel builds Recura's messaging and voice product. The job is "inbox functionality, message threading, and conversation state", "automation triggers", and "reliability and correctness in event-driven user flows". The problem will likely come from this area. The [practice](practice/) folder has five problems from it:
+The panel builds Recura's messaging and voice product. The job is "inbox functionality, message threading, and conversation state", "automation triggers", and "reliability and correctness in event-driven user flows". The problem will likely come from this area. The [practice](practice/) folder has six problems from it:
 
 1. [Unified inbox](practice/01-unified-inbox.md): SMS, calls, and web chat in one thread per patient.
 2. [Automations](practice/02-automations.md): triggers, conditions, waits, and actions (this extends your take-home).
 3. [Appointment reminders](practice/03-reminders.md): scheduled sends at scale, with replies.
 4. [AI receptionist](practice/04-ai-receptionist.md): a voice agent that answers calls and books.
 5. [Booking](practice/05-booking.md): no double bookings of providers, rooms, or devices.
+6. [Patient portal](practice/06-patient-portal.md): patients book, fill out forms, and pay, on top of PatientNow.
 
 If the problem is something else, use the same three stages. The method in [game-plan.md](game-plan.md) works for any problem.
 
